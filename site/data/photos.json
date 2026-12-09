@@ -214,139 +214,123 @@
   ],
   "photos": [
     {
-      "id": "P0949",
-      "title": "商工祭2026_6",
+      "id": "P1001",
+      "title": "渤海交流の碑",
       "spot": "その他",
       "area": "",
       "season": [],
       "tags": [
-        "夜景",
-        "イルミネーション",
-        "商工祭",
-        "ドローン",
-        "SNS向き"
+        "チラシ・ポスター向き"
       ],
-      "image": "assets/img/lib/P0949-new.jpg",
+      "image": "assets/img/lib/P1001-new.jpg",
       "alt": "",
       "restricted": false,
-      "genre": "イベント"
+      "genre": "自然風景"
     },
     {
-      "id": "P0948",
-      "title": "商工祭2026_5",
+      "id": "P1000",
+      "title": "野口雨情　腰巻2",
       "spot": "その他",
       "area": "",
       "season": [],
       "tags": [
-        "夜景",
-        "花火",
-        "商工祭",
-        "SNS向き"
+        "チラシ・ポスター向き"
       ],
-      "image": "assets/img/lib/P0948-new.jpg",
+      "image": "assets/img/lib/P1000-new.jpg",
       "alt": "",
       "restricted": false,
-      "genre": "イベント"
+      "genre": "自然風景"
     },
     {
-      "id": "P0947",
-      "title": "商工祭2026_4",
+      "id": "P0999",
+      "title": "無縁墓地全景",
       "spot": "その他",
       "area": "",
       "season": [],
       "tags": [
-        "夜景",
-        "花火",
-        "商工祭",
-        "SNS向き"
+        "チラシ・ポスター向き"
       ],
-      "image": "assets/img/lib/P0947-new.jpg",
+      "image": "assets/img/lib/P0999-new.jpg",
       "alt": "",
       "restricted": false,
-      "genre": "イベント"
+      "genre": "自然風景"
     },
     {
-      "id": "P0946",
-      "title": "商工祭2026_3",
+      "id": "P0998",
+      "title": "無縁墓地近景",
       "spot": "その他",
       "area": "",
       "season": [],
       "tags": [
-        "夜景",
-        "花火",
-        "商工祭",
-        "SNS向き"
+        "チラシ・ポスター向き"
       ],
-      "image": "assets/img/lib/P0946-new.jpg",
+      "image": "assets/img/lib/P0998-new.jpg",
       "alt": "",
       "restricted": false,
-      "genre": "イベント"
+      "genre": "自然風景"
     },
     {
-      "id": "P0945",
-      "title": "商工祭2026_2",
+      "id": "P0997",
+      "title": "福専寺",
       "spot": "その他",
       "area": "",
       "season": [],
       "tags": [
-        "夜景",
-        "花火",
-        "商工祭",
-        "SNS向き"
+        "寺",
+        "チラシ・ポスター向き"
       ],
-      "image": "assets/img/lib/P0945-new.jpg",
+      "image": "assets/img/lib/P0997-new.jpg",
       "alt": "",
       "restricted": false,
-      "genre": "イベント"
+      "genre": "自然風景"
     },
     {
-      "id": "P0944",
-      "title": "商工祭2026_1",
+      "id": "P0996",
+      "title": "福浦港1",
       "spot": "その他",
       "area": "",
       "season": [],
       "tags": [
-        "夜景",
-        "花火",
-        "商工祭",
-        "SNS向き"
+        "福浦",
+        "港",
+        "チラシ・ポスター向き"
       ],
-      "image": "assets/img/lib/P0944-new.jpg",
+      "image": "assets/img/lib/P0996-new.jpg",
       "alt": "",
       "restricted": false,
-      "genre": "イベント"
+      "genre": "自然風景"
     },
     {
-      "id": "P0943",
-      "title": "機具岩_39",
-      "spot": "機具岩",
-      "area": "富来エリア",
+      "id": "P0995",
+      "title": "港入口2",
+      "spot": "その他",
+      "area": "",
       "season": [],
       "tags": [
-        "岩",
-        "ライトアップ",
-        "SNS向き"
+        "福浦",
+        "港",
+        "チラシ・ポスター向き"
       ],
-      "image": "assets/img/lib/P0943-new.jpg",
+      "image": "assets/img/lib/P0995-new.jpg",
       "alt": "",
       "restricted": false,
-      "genre": "イベント"
+      "genre": "自然風景"
     },
     {
-      "id": "P0942",
-      "title": "機具岩_38",
-      "spot": "機具岩",
-      "area": "富来エリア",
+      "id": "P0994",
+      "title": "港入口",
+      "spot": "その他",
+      "area": "",
       "season": [],
       "tags": [
-        "岩",
-        "ライトアップ",
-        "SNS向き"
+        "福浦",
+        "港",
+        "チラシ・ポスター向き"
       ],
-      "image": "assets/img/lib/P0942-new.jpg",
+      "image": "assets/img/lib/P0994-new.jpg",
       "alt": "",
       "restricted": false,
-      "genre": "イベント"
+      "genre": "自然風景"
     }
   ],
   "seasons": [

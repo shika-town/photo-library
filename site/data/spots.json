@@ -6607,6 +6607,47 @@
           "genre": "イベント"
         },
         {
+          "id": "P0950",
+          "thumb": "../assets/img/lib/P0950-thumb.jpg",
+          "large": "../assets/img/lib/P0950-large.jpg",
+          "caption": "志賀町優良特産品_さざえ最中2",
+          "tags": [
+            "お土産",
+            "特産品",
+            "食",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
+          "id": "P0985",
+          "thumb": "../assets/img/lib/P0985-thumb.jpg",
+          "large": "../assets/img/lib/P0985-large.jpg",
+          "caption": "志賀町優良特産品_もみいか",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
+          "id": "P0986",
+          "thumb": "../assets/img/lib/P0986-thumb.jpg",
+          "large": "../assets/img/lib/P0986-large.jpg",
+          "caption": "極楽坂由来看板",
+          "tags": [
+            "チラシ・ポスター向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "自然風景"
+        },
+        {
           "id": "P0549",
           "thumb": "../assets/img/lib/P0549-thumb.jpg",
           "large": "../assets/img/lib/P0549-large.jpg",
@@ -7138,6 +7179,33 @@
           "genre": "イベント"
         },
         {
+          "id": "P0951",
+          "thumb": "../assets/img/lib/P0951-thumb.jpg",
+          "large": "../assets/img/lib/P0951-large.jpg",
+          "caption": "志賀町優良特産品_カネヨ醬油2",
+          "tags": [
+            "お土産",
+            "特産品",
+            "食",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
+          "id": "P0987",
+          "thumb": "../assets/img/lib/P0987-thumb.jpg",
+          "large": "../assets/img/lib/P0987-large.jpg",
+          "caption": "地蔵様",
+          "tags": [
+            "チラシ・ポスター向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "自然風景"
+        },
+        {
           "id": "P0550",
           "thumb": "../assets/img/lib/P0550-thumb.jpg",
           "large": "../assets/img/lib/P0550-large.jpg",
@@ -7618,6 +7686,33 @@
           "genre": "イベント"
         },
         {
+          "id": "P0952",
+          "thumb": "../assets/img/lib/P0952-thumb.jpg",
+          "large": "../assets/img/lib/P0952-large.jpg",
+          "caption": "志賀町優良特産品_カニ",
+          "tags": [
+            "お土産",
+            "特産品",
+            "食",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
+          "id": "P0988",
+          "thumb": "../assets/img/lib/P0988-thumb.jpg",
+          "large": "../assets/img/lib/P0988-large.jpg",
+          "caption": "無縁墓地近景1",
+          "tags": [
+            "チラシ・ポスター向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "自然風景"
+        },
+        {
           "id": "P0551",
           "thumb": "../assets/img/lib/P0551-thumb.jpg",
           "large": "../assets/img/lib/P0551-large.jpg",
@@ -8038,6 +8133,18 @@
           "genre": "イベント"
         },
         {
+          "id": "P0989",
+          "thumb": "../assets/img/lib/P0989-thumb.jpg",
+          "large": "../assets/img/lib/P0989-large.jpg",
+          "caption": "無縁墓地全景2",
+          "tags": [
+            "チラシ・ポスター向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "自然風景"
+        },
+        {
           "id": "P0552",
           "thumb": "../assets/img/lib/P0552-thumb.jpg",
           "large": "../assets/img/lib/P0552-large.jpg",
@@ -8396,6 +8503,18 @@
           "genre": "イベント"
         },
         {
+          "id": "P0990",
+          "thumb": "../assets/img/lib/P0990-thumb.jpg",
+          "large": "../assets/img/lib/P0990-large.jpg",
+          "caption": "無縁墓地全景3",
+          "tags": [
+            "チラシ・ポスター向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "自然風景"
+        },
+        {
           "id": "P0553",
           "thumb": "../assets/img/lib/P0553-thumb.jpg",
           "large": "../assets/img/lib/P0553-large.jpg",
@@ -8665,6 +8784,19 @@
           "genre": "自然風景"
         },
         {
+          "id": "P0991",
+          "thumb": "../assets/img/lib/P0991-thumb.jpg",
+          "large": "../assets/img/lib/P0991-large.jpg",
+          "caption": "猿田彦神社",
+          "tags": [
+            "神社",
+            "チラシ・ポスター向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "自然風景"
+        },
+        {
           "id": "P0554",
           "thumb": "../assets/img/lib/P0554-thumb.jpg",
           "large": "../assets/img/lib/P0554-large.jpg",
@@ -8857,6 +8989,18 @@
           "genre": "自然風景"
         },
         {
+          "id": "P0992",
+          "thumb": "../assets/img/lib/P0992-thumb.jpg",
+          "large": "../assets/img/lib/P0992-large.jpg",
+          "caption": "過去帳看板",
+          "tags": [
+            "チラシ・ポスター向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "自然風景"
+        },
+        {
           "id": "P0555",
           "thumb": "../assets/img/lib/P0555-thumb.jpg",
           "large": "../assets/img/lib/P0555-large.jpg",
@@ -9016,6 +9160,19 @@
           "genre": "祭り"
         },
         {
+          "id": "P0993",
+          "thumb": "../assets/img/lib/P0993-thumb.jpg",
+          "large": "../assets/img/lib/P0993-large.jpg",
+          "caption": "金刀比羅神社",
+          "tags": [
+            "神社",
+            "チラシ・ポスター向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "自然風景"
+        },
+        {
           "id": "P0556",
           "thumb": "../assets/img/lib/P0556-thumb.jpg",
           "large": "../assets/img/lib/P0556-large.jpg",
@@ -9132,6 +9289,20 @@
           "genre": "祭り"
         },
         {
+          "id": "P0994",
+          "thumb": "../assets/img/lib/P0994-thumb.jpg",
+          "large": "../assets/img/lib/P0994-large.jpg",
+          "caption": "港入口",
+          "tags": [
+            "福浦",
+            "港",
+            "チラシ・ポスター向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "自然風景"
+        },
+        {
           "id": "P0557",
           "thumb": "../assets/img/lib/P0557-thumb.jpg",
           "large": "../assets/img/lib/P0557-large.jpg",
@@ -9234,6 +9405,20 @@
           "genre": "祭り"
         },
         {
+          "id": "P0995",
+          "thumb": "../assets/img/lib/P0995-thumb.jpg",
+          "large": "../assets/img/lib/P0995-large.jpg",
+          "caption": "港入口2",
+          "tags": [
+            "福浦",
+            "港",
+            "チラシ・ポスター向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "自然風景"
+        },
+        {
           "id": "P0558",
           "thumb": "../assets/img/lib/P0558-thumb.jpg",
           "large": "../assets/img/lib/P0558-large.jpg",
@@ -9301,6 +9486,20 @@
           "season": [],
           "restricted": false,
           "genre": "祭り"
+        },
+        {
+          "id": "P0996",
+          "thumb": "../assets/img/lib/P0996-thumb.jpg",
+          "large": "../assets/img/lib/P0996-large.jpg",
+          "caption": "福浦港1",
+          "tags": [
+            "福浦",
+            "港",
+            "チラシ・ポスター向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "自然風景"
         },
         {
           "id": "P0559",
@@ -9373,6 +9572,19 @@
           "genre": "祭り"
         },
         {
+          "id": "P0997",
+          "thumb": "../assets/img/lib/P0997-thumb.jpg",
+          "large": "../assets/img/lib/P0997-large.jpg",
+          "caption": "福専寺",
+          "tags": [
+            "寺",
+            "チラシ・ポスター向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "自然風景"
+        },
+        {
           "id": "P0732",
           "thumb": "../assets/img/lib/P0732-thumb.jpg",
           "large": "../assets/img/lib/P0732-large.jpg",
@@ -9426,6 +9638,18 @@
           "season": [],
           "restricted": false,
           "genre": "祭り"
+        },
+        {
+          "id": "P0998",
+          "thumb": "../assets/img/lib/P0998-thumb.jpg",
+          "large": "../assets/img/lib/P0998-large.jpg",
+          "caption": "無縁墓地近景",
+          "tags": [
+            "チラシ・ポスター向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "自然風景"
         },
         {
           "id": "P0733",
@@ -9483,6 +9707,18 @@
           "genre": "祭り"
         },
         {
+          "id": "P0999",
+          "thumb": "../assets/img/lib/P0999-thumb.jpg",
+          "large": "../assets/img/lib/P0999-large.jpg",
+          "caption": "無縁墓地全景",
+          "tags": [
+            "チラシ・ポスター向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "自然風景"
+        },
+        {
           "id": "P0734",
           "thumb": "../assets/img/lib/P0734-thumb.jpg",
           "large": "../assets/img/lib/P0734-large.jpg",
@@ -9538,6 +9774,18 @@
           "genre": "祭り"
         },
         {
+          "id": "P1000",
+          "thumb": "../assets/img/lib/P1000-thumb.jpg",
+          "large": "../assets/img/lib/P1000-large.jpg",
+          "caption": "野口雨情　腰巻2",
+          "tags": [
+            "チラシ・ポスター向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "自然風景"
+        },
+        {
           "id": "P0750",
           "thumb": "../assets/img/lib/P0750-thumb.jpg",
           "large": "../assets/img/lib/P0750-large.jpg",
@@ -9577,6 +9825,18 @@
           "season": [],
           "restricted": false,
           "genre": "祭り"
+        },
+        {
+          "id": "P1001",
+          "thumb": "../assets/img/lib/P1001-thumb.jpg",
+          "large": "../assets/img/lib/P1001-large.jpg",
+          "caption": "渤海交流の碑",
+          "tags": [
+            "チラシ・ポスター向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "自然風景"
         },
         {
           "id": "P0751",
@@ -11616,7 +11876,7 @@
           "genre": "自然風景"
         }
       ],
-      "count": 385
+      "count": 405
     }
   ]
 }

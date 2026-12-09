@@ -1,183 +1,167 @@
 {
   "meta": {
     "note": "photos.json と spots.json から自動生成しています。直接編集せず、scripts/build-library.py を実行してください。",
-    "count": 743
+    "count": 763
   },
   "photos": [
     {
-      "title": "商工祭2026_6",
+      "title": "渤海交流の碑",
       "spot": "その他",
       "spotId": "other",
       "area": "",
       "season": [],
       "tags": [
-        "夜景",
-        "イルミネーション",
-        "商工祭",
-        "ドローン",
-        "SNS向き"
+        "チラシ・ポスター向き"
       ],
-      "thumb": "assets/img/lib/P0949-thumb.jpg",
-      "large": "assets/img/lib/P0949-large.jpg",
+      "thumb": "assets/img/lib/P1001-thumb.jpg",
+      "large": "assets/img/lib/P1001-large.jpg",
       "alt": "",
       "credit": "© 志賀町",
       "photographer": "志賀町",
       "source": "新着写真",
       "restricted": false,
-      "genre": "イベント",
-      "id": "P0949"
+      "genre": "自然風景",
+      "id": "P1001"
     },
     {
-      "title": "商工祭2026_5",
+      "title": "野口雨情　腰巻2",
       "spot": "その他",
       "spotId": "other",
       "area": "",
       "season": [],
       "tags": [
-        "夜景",
-        "花火",
-        "商工祭",
-        "SNS向き"
+        "チラシ・ポスター向き"
       ],
-      "thumb": "assets/img/lib/P0948-thumb.jpg",
-      "large": "assets/img/lib/P0948-large.jpg",
+      "thumb": "assets/img/lib/P1000-thumb.jpg",
+      "large": "assets/img/lib/P1000-large.jpg",
       "alt": "",
       "credit": "© 志賀町",
       "photographer": "志賀町",
       "source": "新着写真",
       "restricted": false,
-      "genre": "イベント",
-      "id": "P0948"
+      "genre": "自然風景",
+      "id": "P1000"
     },
     {
-      "title": "商工祭2026_4",
+      "title": "無縁墓地全景",
       "spot": "その他",
       "spotId": "other",
       "area": "",
       "season": [],
       "tags": [
-        "夜景",
-        "花火",
-        "商工祭",
-        "SNS向き"
+        "チラシ・ポスター向き"
       ],
-      "thumb": "assets/img/lib/P0947-thumb.jpg",
-      "large": "assets/img/lib/P0947-large.jpg",
+      "thumb": "assets/img/lib/P0999-thumb.jpg",
+      "large": "assets/img/lib/P0999-large.jpg",
       "alt": "",
       "credit": "© 志賀町",
       "photographer": "志賀町",
       "source": "新着写真",
       "restricted": false,
-      "genre": "イベント",
-      "id": "P0947"
+      "genre": "自然風景",
+      "id": "P0999"
     },
     {
-      "title": "商工祭2026_3",
+      "title": "無縁墓地近景",
       "spot": "その他",
       "spotId": "other",
       "area": "",
       "season": [],
       "tags": [
-        "夜景",
-        "花火",
-        "商工祭",
-        "SNS向き"
+        "チラシ・ポスター向き"
       ],
-      "thumb": "assets/img/lib/P0946-thumb.jpg",
-      "large": "assets/img/lib/P0946-large.jpg",
+      "thumb": "assets/img/lib/P0998-thumb.jpg",
+      "large": "assets/img/lib/P0998-large.jpg",
       "alt": "",
       "credit": "© 志賀町",
       "photographer": "志賀町",
       "source": "新着写真",
       "restricted": false,
-      "genre": "イベント",
-      "id": "P0946"
+      "genre": "自然風景",
+      "id": "P0998"
     },
     {
-      "title": "商工祭2026_2",
+      "title": "福専寺",
       "spot": "その他",
       "spotId": "other",
       "area": "",
       "season": [],
       "tags": [
-        "夜景",
-        "花火",
-        "商工祭",
-        "SNS向き"
+        "寺",
+        "チラシ・ポスター向き"
       ],
-      "thumb": "assets/img/lib/P0945-thumb.jpg",
-      "large": "assets/img/lib/P0945-large.jpg",
+      "thumb": "assets/img/lib/P0997-thumb.jpg",
+      "large": "assets/img/lib/P0997-large.jpg",
       "alt": "",
       "credit": "© 志賀町",
       "photographer": "志賀町",
       "source": "新着写真",
       "restricted": false,
-      "genre": "イベント",
-      "id": "P0945"
+      "genre": "自然風景",
+      "id": "P0997"
     },
     {
-      "title": "商工祭2026_1",
+      "title": "福浦港1",
       "spot": "その他",
       "spotId": "other",
       "area": "",
       "season": [],
       "tags": [
-        "夜景",
-        "花火",
-        "商工祭",
-        "SNS向き"
+        "福浦",
+        "港",
+        "チラシ・ポスター向き"
       ],
-      "thumb": "assets/img/lib/P0944-thumb.jpg",
-      "large": "assets/img/lib/P0944-large.jpg",
+      "thumb": "assets/img/lib/P0996-thumb.jpg",
+      "large": "assets/img/lib/P0996-large.jpg",
       "alt": "",
       "credit": "© 志賀町",
       "photographer": "志賀町",
       "source": "新着写真",
       "restricted": false,
-      "genre": "イベント",
-      "id": "P0944"
+      "genre": "自然風景",
+      "id": "P0996"
     },
     {
-      "title": "機具岩_39",
-      "spot": "機具岩",
-      "spotId": "hatago",
-      "area": "富来エリア",
+      "title": "港入口2",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
       "season": [],
       "tags": [
-        "岩",
-        "ライトアップ",
-        "SNS向き"
+        "福浦",
+        "港",
+        "チラシ・ポスター向き"
       ],
-      "thumb": "assets/img/lib/P0943-thumb.jpg",
-      "large": "assets/img/lib/P0943-large.jpg",
+      "thumb": "assets/img/lib/P0995-thumb.jpg",
+      "large": "assets/img/lib/P0995-large.jpg",
       "alt": "",
       "credit": "© 志賀町",
       "photographer": "志賀町",
       "source": "新着写真",
       "restricted": false,
-      "genre": "イベント",
-      "id": "P0943"
+      "genre": "自然風景",
+      "id": "P0995"
     },
     {
-      "title": "機具岩_38",
-      "spot": "機具岩",
-      "spotId": "hatago",
-      "area": "富来エリア",
+      "title": "港入口",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
       "season": [],
       "tags": [
-        "岩",
-        "ライトアップ",
-        "SNS向き"
+        "福浦",
+        "港",
+        "チラシ・ポスター向き"
       ],
-      "thumb": "assets/img/lib/P0942-thumb.jpg",
-      "large": "assets/img/lib/P0942-large.jpg",
+      "thumb": "assets/img/lib/P0994-thumb.jpg",
+      "large": "assets/img/lib/P0994-large.jpg",
       "alt": "",
       "credit": "© 志賀町",
       "photographer": "志賀町",
       "source": "新着写真",
       "restricted": false,
-      "genre": "イベント",
-      "id": "P0942"
+      "genre": "自然風景",
+      "id": "P0994"
     },
     {
       "title": "手のひらのさくら貝",
@@ -2434,6 +2418,27 @@
       "id": "P0869"
     },
     {
+      "title": "機具岩_38",
+      "spot": "機具岩",
+      "spotId": "hatago",
+      "area": "富来エリア",
+      "season": [],
+      "tags": [
+        "岩",
+        "ライトアップ",
+        "SNS向き"
+      ],
+      "thumb": "assets/img/lib/P0942-thumb.jpg",
+      "large": "assets/img/lib/P0942-large.jpg",
+      "alt": "機具岩_38",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "機具岩",
+      "restricted": false,
+      "genre": "イベント",
+      "id": "P0942"
+    },
+    {
       "title": "機具岩_19",
       "spot": "機具岩",
       "spotId": "hatago",
@@ -2474,6 +2479,27 @@
       "restricted": false,
       "genre": "観光地",
       "id": "P0858"
+    },
+    {
+      "title": "機具岩_39",
+      "spot": "機具岩",
+      "spotId": "hatago",
+      "area": "富来エリア",
+      "season": [],
+      "tags": [
+        "岩",
+        "ライトアップ",
+        "SNS向き"
+      ],
+      "thumb": "assets/img/lib/P0943-thumb.jpg",
+      "large": "assets/img/lib/P0943-large.jpg",
+      "alt": "機具岩_39",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "機具岩",
+      "restricted": false,
+      "genre": "イベント",
+      "id": "P0943"
     },
     {
       "title": "機具岩_20",
@@ -9084,6 +9110,113 @@
       "id": "P0939"
     },
     {
+      "title": "商工祭2026_1",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "夜景",
+        "花火",
+        "商工祭",
+        "SNS向き"
+      ],
+      "thumb": "assets/img/lib/P0944-thumb.jpg",
+      "large": "assets/img/lib/P0944-large.jpg",
+      "alt": "商工祭2026_1",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "イベント",
+      "id": "P0944"
+    },
+    {
+      "title": "商工祭2026_6",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "夜景",
+        "イルミネーション",
+        "商工祭",
+        "ドローン",
+        "SNS向き"
+      ],
+      "thumb": "assets/img/lib/P0949-thumb.jpg",
+      "large": "assets/img/lib/P0949-large.jpg",
+      "alt": "商工祭2026_6",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "イベント",
+      "id": "P0949"
+    },
+    {
+      "title": "志賀町優良特産品_さざえ最中2",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "食",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0950-thumb.jpg",
+      "large": "assets/img/lib/P0950-large.jpg",
+      "alt": "志賀町優良特産品_さざえ最中2",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0950"
+    },
+    {
+      "title": "志賀町優良特産品_もみいか",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0985-thumb.jpg",
+      "large": "assets/img/lib/P0985-large.jpg",
+      "alt": "志賀町優良特産品_もみいか",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0985"
+    },
+    {
+      "title": "極楽坂由来看板",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "チラシ・ポスター向き"
+      ],
+      "thumb": "assets/img/lib/P0986-thumb.jpg",
+      "large": "assets/img/lib/P0986-large.jpg",
+      "alt": "極楽坂由来看板",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "自然風景",
+      "id": "P0986"
+    },
+    {
       "title": "高爪山_4",
       "spot": "その他",
       "spotId": "other",
@@ -9838,6 +9971,69 @@
       "id": "P0926"
     },
     {
+      "title": "商工祭2026_2",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "夜景",
+        "花火",
+        "商工祭",
+        "SNS向き"
+      ],
+      "thumb": "assets/img/lib/P0945-thumb.jpg",
+      "large": "assets/img/lib/P0945-large.jpg",
+      "alt": "商工祭2026_2",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "イベント",
+      "id": "P0945"
+    },
+    {
+      "title": "志賀町優良特産品_カネヨ醬油2",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "食",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0951-thumb.jpg",
+      "large": "assets/img/lib/P0951-large.jpg",
+      "alt": "志賀町優良特産品_カネヨ醬油2",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0951"
+    },
+    {
+      "title": "地蔵様",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "チラシ・ポスター向き"
+      ],
+      "thumb": "assets/img/lib/P0987-thumb.jpg",
+      "large": "assets/img/lib/P0987-large.jpg",
+      "alt": "地蔵様",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "自然風景",
+      "id": "P0987"
+    },
+    {
       "title": "高爪山_5",
       "spot": "その他",
       "spotId": "other",
@@ -10520,6 +10716,69 @@
       "id": "P0927"
     },
     {
+      "title": "商工祭2026_3",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "夜景",
+        "花火",
+        "商工祭",
+        "SNS向き"
+      ],
+      "thumb": "assets/img/lib/P0946-thumb.jpg",
+      "large": "assets/img/lib/P0946-large.jpg",
+      "alt": "商工祭2026_3",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "イベント",
+      "id": "P0946"
+    },
+    {
+      "title": "志賀町優良特産品_カニ",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "食",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0952-thumb.jpg",
+      "large": "assets/img/lib/P0952-large.jpg",
+      "alt": "志賀町優良特産品_カニ",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0952"
+    },
+    {
+      "title": "無縁墓地近景1",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "チラシ・ポスター向き"
+      ],
+      "thumb": "assets/img/lib/P0988-thumb.jpg",
+      "large": "assets/img/lib/P0988-large.jpg",
+      "alt": "無縁墓地近景1",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "自然風景",
+      "id": "P0988"
+    },
+    {
       "title": "高爪山_6",
       "spot": "その他",
       "spotId": "other",
@@ -11114,6 +11373,47 @@
       "id": "P0928"
     },
     {
+      "title": "商工祭2026_4",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "夜景",
+        "花火",
+        "商工祭",
+        "SNS向き"
+      ],
+      "thumb": "assets/img/lib/P0947-thumb.jpg",
+      "large": "assets/img/lib/P0947-large.jpg",
+      "alt": "商工祭2026_4",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "イベント",
+      "id": "P0947"
+    },
+    {
+      "title": "無縁墓地全景2",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "チラシ・ポスター向き"
+      ],
+      "thumb": "assets/img/lib/P0989-thumb.jpg",
+      "large": "assets/img/lib/P0989-large.jpg",
+      "alt": "無縁墓地全景2",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "自然風景",
+      "id": "P0989"
+    },
+    {
       "title": "高爪山_7",
       "spot": "その他",
       "spotId": "other",
@@ -11618,6 +11918,47 @@
       "id": "P0929"
     },
     {
+      "title": "商工祭2026_5",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "夜景",
+        "花火",
+        "商工祭",
+        "SNS向き"
+      ],
+      "thumb": "assets/img/lib/P0948-thumb.jpg",
+      "large": "assets/img/lib/P0948-large.jpg",
+      "alt": "商工祭2026_5",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "イベント",
+      "id": "P0948"
+    },
+    {
+      "title": "無縁墓地全景3",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "チラシ・ポスター向き"
+      ],
+      "thumb": "assets/img/lib/P0990-thumb.jpg",
+      "large": "assets/img/lib/P0990-large.jpg",
+      "alt": "無縁墓地全景3",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "自然風景",
+      "id": "P0990"
+    },
+    {
       "title": "高爪山_8",
       "spot": "その他",
       "spotId": "other",
@@ -12013,6 +12354,26 @@
       "id": "P0930"
     },
     {
+      "title": "猿田彦神社",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "神社",
+        "チラシ・ポスター向き"
+      ],
+      "thumb": "assets/img/lib/P0991-thumb.jpg",
+      "large": "assets/img/lib/P0991-large.jpg",
+      "alt": "猿田彦神社",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "自然風景",
+      "id": "P0991"
+    },
+    {
       "title": "imgsion156",
       "spot": "その他",
       "spotId": "other",
@@ -12296,6 +12657,25 @@
       "id": "P0931"
     },
     {
+      "title": "過去帳看板",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "チラシ・ポスター向き"
+      ],
+      "thumb": "assets/img/lib/P0992-thumb.jpg",
+      "large": "assets/img/lib/P0992-large.jpg",
+      "alt": "過去帳看板",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "自然風景",
+      "id": "P0992"
+    },
+    {
       "title": "コピー ～ 高爪山 1",
       "spot": "その他",
       "spotId": "other",
@@ -12530,6 +12910,26 @@
       "restricted": false,
       "genre": "祭り",
       "id": "P0911"
+    },
+    {
+      "title": "金刀比羅神社",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "神社",
+        "チラシ・ポスター向き"
+      ],
+      "thumb": "assets/img/lib/P0993-thumb.jpg",
+      "large": "assets/img/lib/P0993-large.jpg",
+      "alt": "金刀比羅神社",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "自然風景",
+      "id": "P0993"
     },
     {
       "title": "高爪山_9",
