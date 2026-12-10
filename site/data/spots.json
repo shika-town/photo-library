@@ -6622,6 +6622,48 @@
           "genre": "特産品"
         },
         {
+          "id": "P0953",
+          "thumb": "../assets/img/lib/P0953-thumb.jpg",
+          "large": "../assets/img/lib/P0953-large.jpg",
+          "caption": "志賀町優良特産品_能登白ねぎ",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
+          "id": "P0972",
+          "thumb": "../assets/img/lib/P0972-thumb.jpg",
+          "large": "../assets/img/lib/P0972-large.jpg",
+          "caption": "志賀町優良特産品_いかづくし",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
+          "id": "P0984",
+          "thumb": "../assets/img/lib/P0984-thumb.jpg",
+          "large": "../assets/img/lib/P0984-large.jpg",
+          "caption": "志賀町優良特産品_紅ズワイガニ",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
           "id": "P0985",
           "thumb": "../assets/img/lib/P0985-thumb.jpg",
           "large": "../assets/img/lib/P0985-large.jpg",
@@ -7194,6 +7236,35 @@
           "genre": "特産品"
         },
         {
+          "id": "P0954",
+          "thumb": "../assets/img/lib/P0954-thumb.jpg",
+          "large": "../assets/img/lib/P0954-large.jpg",
+          "caption": "志賀町優良特産品_能登だいこん2",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
+          "id": "P0973",
+          "thumb": "../assets/img/lib/P0973-thumb.jpg",
+          "large": "../assets/img/lib/P0973-large.jpg",
+          "caption": "志賀町優良特産品_さくら貝ネックレス",
+          "tags": [
+            "さくら貝",
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
           "id": "P0987",
           "thumb": "../assets/img/lib/P0987-thumb.jpg",
           "large": "../assets/img/lib/P0987-large.jpg",
@@ -7701,6 +7772,34 @@
           "genre": "特産品"
         },
         {
+          "id": "P0955",
+          "thumb": "../assets/img/lib/P0955-thumb.jpg",
+          "large": "../assets/img/lib/P0955-large.jpg",
+          "caption": "志賀町優良特産品_加能カニ",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
+          "id": "P0974",
+          "thumb": "../assets/img/lib/P0974-thumb.jpg",
+          "large": "../assets/img/lib/P0974-large.jpg",
+          "caption": "志賀町優良特産品_さざえ最中",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
           "id": "P0988",
           "thumb": "../assets/img/lib/P0988-thumb.jpg",
           "large": "../assets/img/lib/P0988-large.jpg",
@@ -8133,6 +8232,35 @@
           "genre": "イベント"
         },
         {
+          "id": "P0956",
+          "thumb": "../assets/img/lib/P0956-thumb.jpg",
+          "large": "../assets/img/lib/P0956-large.jpg",
+          "caption": "志賀町優良特産品_さくら貝",
+          "tags": [
+            "さくら貝",
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
+          "id": "P0975",
+          "thumb": "../assets/img/lib/P0975-thumb.jpg",
+          "large": "../assets/img/lib/P0975-large.jpg",
+          "caption": "志賀町優良特産品_スルメイカいしる干し",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
           "id": "P0989",
           "thumb": "../assets/img/lib/P0989-thumb.jpg",
           "large": "../assets/img/lib/P0989-large.jpg",
@@ -8503,6 +8631,34 @@
           "genre": "イベント"
         },
         {
+          "id": "P0957",
+          "thumb": "../assets/img/lib/P0957-thumb.jpg",
+          "large": "../assets/img/lib/P0957-large.jpg",
+          "caption": "志賀町優良特産品_こぼりのチーズまんじゅう",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
+          "id": "P0976",
+          "thumb": "../assets/img/lib/P0976-thumb.jpg",
+          "large": "../assets/img/lib/P0976-large.jpg",
+          "caption": "志賀町優良特産品_加能ガニ",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
           "id": "P0990",
           "thumb": "../assets/img/lib/P0990-thumb.jpg",
           "large": "../assets/img/lib/P0990-large.jpg",
@@ -8784,6 +8940,34 @@
           "genre": "自然風景"
         },
         {
+          "id": "P0958",
+          "thumb": "../assets/img/lib/P0958-thumb.jpg",
+          "large": "../assets/img/lib/P0958-large.jpg",
+          "caption": "志賀町優良特産品_ころダック",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
+          "id": "P0977",
+          "thumb": "../assets/img/lib/P0977-thumb.jpg",
+          "large": "../assets/img/lib/P0977-large.jpg",
+          "caption": "志賀町優良特産品_活アワビ",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
           "id": "P0991",
           "thumb": "../assets/img/lib/P0991-thumb.jpg",
           "large": "../assets/img/lib/P0991-large.jpg",
@@ -8989,6 +9173,34 @@
           "genre": "自然風景"
         },
         {
+          "id": "P0959",
+          "thumb": "../assets/img/lib/P0959-thumb.jpg",
+          "large": "../assets/img/lib/P0959-large.jpg",
+          "caption": "志賀町優良特産品_ころちゃん",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
+          "id": "P0978",
+          "thumb": "../assets/img/lib/P0978-thumb.jpg",
+          "large": "../assets/img/lib/P0978-large.jpg",
+          "caption": "志賀町優良特産品_活サザエ2",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
           "id": "P0992",
           "thumb": "../assets/img/lib/P0992-thumb.jpg",
           "large": "../assets/img/lib/P0992-large.jpg",
@@ -9160,6 +9372,35 @@
           "genre": "祭り"
         },
         {
+          "id": "P0960",
+          "thumb": "../assets/img/lib/P0960-thumb.jpg",
+          "large": "../assets/img/lib/P0960-large.jpg",
+          "caption": "志賀町優良特産品_さくら貝円ストラップ",
+          "tags": [
+            "さくら貝",
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
+          "id": "P0979",
+          "thumb": "../assets/img/lib/P0979-thumb.jpg",
+          "large": "../assets/img/lib/P0979-large.jpg",
+          "caption": "志賀町優良特産品_志賀疾風太鼓",
+          "tags": [
+            "お土産",
+            "特産品",
+            "SNS向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "祭り"
+        },
+        {
           "id": "P0993",
           "thumb": "../assets/img/lib/P0993-thumb.jpg",
           "large": "../assets/img/lib/P0993-large.jpg",
@@ -9289,6 +9530,34 @@
           "genre": "祭り"
         },
         {
+          "id": "P0961",
+          "thumb": "../assets/img/lib/P0961-thumb.jpg",
+          "large": "../assets/img/lib/P0961-large.jpg",
+          "caption": "志賀町優良特産品_てらおか風舎の能登牛物語",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
+          "id": "P0980",
+          "thumb": "../assets/img/lib/P0980-thumb.jpg",
+          "large": "../assets/img/lib/P0980-large.jpg",
+          "caption": "志賀町優良特産品_能登牛すきやき肉",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
           "id": "P0994",
           "thumb": "../assets/img/lib/P0994-thumb.jpg",
           "large": "../assets/img/lib/P0994-large.jpg",
@@ -9405,6 +9674,34 @@
           "genre": "祭り"
         },
         {
+          "id": "P0962",
+          "thumb": "../assets/img/lib/P0962-thumb.jpg",
+          "large": "../assets/img/lib/P0962-large.jpg",
+          "caption": "志賀町優良特産品_ますほ貝ネックレス",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
+          "id": "P0981",
+          "thumb": "../assets/img/lib/P0981-thumb.jpg",
+          "large": "../assets/img/lib/P0981-large.jpg",
+          "caption": "志賀町優良特産品_能登金時",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
           "id": "P0995",
           "thumb": "../assets/img/lib/P0995-thumb.jpg",
           "large": "../assets/img/lib/P0995-large.jpg",
@@ -9486,6 +9783,34 @@
           "season": [],
           "restricted": false,
           "genre": "祭り"
+        },
+        {
+          "id": "P0963",
+          "thumb": "../assets/img/lib/P0963-thumb.jpg",
+          "large": "../assets/img/lib/P0963-large.jpg",
+          "caption": "志賀町優良特産品_嫁入り紅白幸せせんべい",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
+          "id": "P0982",
+          "thumb": "../assets/img/lib/P0982-thumb.jpg",
+          "large": "../assets/img/lib/P0982-large.jpg",
+          "caption": "志賀町優良特産品_能登汐風ごぼう",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
         },
         {
           "id": "P0996",
@@ -9572,6 +9897,34 @@
           "genre": "祭り"
         },
         {
+          "id": "P0964",
+          "thumb": "../assets/img/lib/P0964-thumb.jpg",
+          "large": "../assets/img/lib/P0964-large.jpg",
+          "caption": "志賀町優良特産品_最勝幸露柿（スティック柿）",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
+          "id": "P0983",
+          "thumb": "../assets/img/lib/P0983-thumb.jpg",
+          "large": "../assets/img/lib/P0983-large.jpg",
+          "caption": "志賀町優良特産品_能登豚",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
           "id": "P0997",
           "thumb": "../assets/img/lib/P0997-thumb.jpg",
           "large": "../assets/img/lib/P0997-large.jpg",
@@ -9638,6 +9991,20 @@
           "season": [],
           "restricted": false,
           "genre": "祭り"
+        },
+        {
+          "id": "P0965",
+          "thumb": "../assets/img/lib/P0965-thumb.jpg",
+          "large": "../assets/img/lib/P0965-large.jpg",
+          "caption": "志賀町優良特産品_最勝幸露柿（切りころ柿）",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
         },
         {
           "id": "P0998",
@@ -9707,6 +10074,20 @@
           "genre": "祭り"
         },
         {
+          "id": "P0966",
+          "thumb": "../assets/img/lib/P0966-thumb.jpg",
+          "large": "../assets/img/lib/P0966-large.jpg",
+          "caption": "志賀町優良特産品_志賀あられ",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
           "id": "P0999",
           "thumb": "../assets/img/lib/P0999-thumb.jpg",
           "large": "../assets/img/lib/P0999-large.jpg",
@@ -9774,16 +10155,18 @@
           "genre": "祭り"
         },
         {
-          "id": "P1000",
-          "thumb": "../assets/img/lib/P1000-thumb.jpg",
-          "large": "../assets/img/lib/P1000-large.jpg",
-          "caption": "野口雨情　腰巻2",
+          "id": "P0967",
+          "thumb": "../assets/img/lib/P0967-thumb.jpg",
+          "large": "../assets/img/lib/P0967-large.jpg",
+          "caption": "志賀町優良特産品_志賀かきもち",
           "tags": [
-            "チラシ・ポスター向き"
+            "お土産",
+            "特産品",
+            "印刷物向き"
           ],
           "season": [],
           "restricted": false,
-          "genre": "自然風景"
+          "genre": "特産品"
         },
         {
           "id": "P0750",
@@ -9827,6 +10210,20 @@
           "genre": "祭り"
         },
         {
+          "id": "P0968",
+          "thumb": "../assets/img/lib/P0968-thumb.jpg",
+          "large": "../assets/img/lib/P0968-large.jpg",
+          "caption": "志賀町優良特産品_志賀米コシヒカリ",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
           "id": "P1001",
           "thumb": "../assets/img/lib/P1001-thumb.jpg",
           "large": "../assets/img/lib/P1001-large.jpg",
@@ -9866,6 +10263,20 @@
           "genre": "祭り"
         },
         {
+          "id": "P0969",
+          "thumb": "../assets/img/lib/P0969-thumb.jpg",
+          "large": "../assets/img/lib/P0969-large.jpg",
+          "caption": "志賀町優良特産品_能登かぼちゃ",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
           "id": "P0752",
           "thumb": "../assets/img/lib/P0752-thumb.jpg",
           "large": "../assets/img/lib/P0752-large.jpg",
@@ -9893,6 +10304,20 @@
           "genre": "祭り"
         },
         {
+          "id": "P0970",
+          "thumb": "../assets/img/lib/P0970-thumb.jpg",
+          "large": "../assets/img/lib/P0970-large.jpg",
+          "caption": "志賀町優良特産品_能登だいこん",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
+        },
+        {
           "id": "P0753",
           "thumb": "../assets/img/lib/P0753-thumb.jpg",
           "large": "../assets/img/lib/P0753-large.jpg",
@@ -9918,6 +10343,20 @@
           "season": [],
           "restricted": false,
           "genre": "祭り"
+        },
+        {
+          "id": "P0971",
+          "thumb": "../assets/img/lib/P0971-thumb.jpg",
+          "large": "../assets/img/lib/P0971-large.jpg",
+          "caption": "志賀町優良特産品_能登長なす",
+          "tags": [
+            "お土産",
+            "特産品",
+            "印刷物向き"
+          ],
+          "season": [],
+          "restricted": false,
+          "genre": "特産品"
         },
         {
           "id": "P0754",
@@ -11876,7 +12315,7 @@
           "genre": "自然風景"
         }
       ],
-      "count": 405
+      "count": 436
     }
   ]
 }

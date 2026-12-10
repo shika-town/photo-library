@@ -231,20 +231,6 @@ window.SPL_DATA = {
       "genre": "自然風景"
     },
     {
-      "id": "P1000",
-      "title": "野口雨情　腰巻2",
-      "spot": "その他",
-      "area": "",
-      "season": [],
-      "tags": [
-        "チラシ・ポスター向き"
-      ],
-      "image": "assets/img/lib/P1000-new.jpg",
-      "alt": "",
-      "restricted": false,
-      "genre": "自然風景"
-    },
-    {
       "id": "P0999",
       "title": "無縁墓地全景",
       "spot": "その他",
@@ -331,6 +317,21 @@ window.SPL_DATA = {
         "チラシ・ポスター向き"
       ],
       "image": "assets/img/lib/P0994-new.jpg",
+      "alt": "",
+      "restricted": false,
+      "genre": "自然風景"
+    },
+    {
+      "id": "P0993",
+      "title": "金刀比羅神社",
+      "spot": "その他",
+      "area": "",
+      "season": [],
+      "tags": [
+        "神社",
+        "チラシ・ポスター向き"
+      ],
+      "image": "assets/img/lib/P0993-new.jpg",
       "alt": "",
       "restricted": false,
       "genre": "自然風景"

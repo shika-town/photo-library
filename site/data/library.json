@@ -1,7 +1,7 @@
 {
   "meta": {
     "note": "photos.json と spots.json から自動生成しています。直接編集せず、scripts/build-library.py を実行してください。",
-    "count": 763
+    "count": 794
   },
   "photos": [
     {
@@ -22,25 +22,6 @@
       "restricted": false,
       "genre": "自然風景",
       "id": "P1001"
-    },
-    {
-      "title": "野口雨情　腰巻2",
-      "spot": "その他",
-      "spotId": "other",
-      "area": "",
-      "season": [],
-      "tags": [
-        "チラシ・ポスター向き"
-      ],
-      "thumb": "assets/img/lib/P1000-thumb.jpg",
-      "large": "assets/img/lib/P1000-large.jpg",
-      "alt": "",
-      "credit": "© 志賀町",
-      "photographer": "志賀町",
-      "source": "新着写真",
-      "restricted": false,
-      "genre": "自然風景",
-      "id": "P1000"
     },
     {
       "title": "無縁墓地全景",
@@ -162,6 +143,26 @@
       "restricted": false,
       "genre": "自然風景",
       "id": "P0994"
+    },
+    {
+      "title": "金刀比羅神社",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "神社",
+        "チラシ・ポスター向き"
+      ],
+      "thumb": "assets/img/lib/P0993-thumb.jpg",
+      "large": "assets/img/lib/P0993-large.jpg",
+      "alt": "",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "新着写真",
+      "restricted": false,
+      "genre": "自然風景",
+      "id": "P0993"
     },
     {
       "title": "手のひらのさくら貝",
@@ -9177,6 +9178,69 @@
       "id": "P0950"
     },
     {
+      "title": "志賀町優良特産品_能登白ねぎ",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0953-thumb.jpg",
+      "large": "assets/img/lib/P0953-large.jpg",
+      "alt": "志賀町優良特産品_能登白ねぎ",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0953"
+    },
+    {
+      "title": "志賀町優良特産品_いかづくし",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0972-thumb.jpg",
+      "large": "assets/img/lib/P0972-large.jpg",
+      "alt": "志賀町優良特産品_いかづくし",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0972"
+    },
+    {
+      "title": "志賀町優良特産品_紅ズワイガニ",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0984-thumb.jpg",
+      "large": "assets/img/lib/P0984-large.jpg",
+      "alt": "志賀町優良特産品_紅ズワイガニ",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0984"
+    },
+    {
       "title": "志賀町優良特産品_もみいか",
       "spot": "その他",
       "spotId": "other",
@@ -10015,6 +10079,49 @@
       "id": "P0951"
     },
     {
+      "title": "志賀町優良特産品_能登だいこん2",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0954-thumb.jpg",
+      "large": "assets/img/lib/P0954-large.jpg",
+      "alt": "志賀町優良特産品_能登だいこん2",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0954"
+    },
+    {
+      "title": "志賀町優良特産品_さくら貝ネックレス",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "さくら貝",
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0973-thumb.jpg",
+      "large": "assets/img/lib/P0973-large.jpg",
+      "alt": "志賀町優良特産品_さくら貝ネックレス",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0973"
+    },
+    {
       "title": "地蔵様",
       "spot": "その他",
       "spotId": "other",
@@ -10760,6 +10867,48 @@
       "id": "P0952"
     },
     {
+      "title": "志賀町優良特産品_加能カニ",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0955-thumb.jpg",
+      "large": "assets/img/lib/P0955-large.jpg",
+      "alt": "志賀町優良特産品_加能カニ",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0955"
+    },
+    {
+      "title": "志賀町優良特産品_さざえ最中",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0974-thumb.jpg",
+      "large": "assets/img/lib/P0974-large.jpg",
+      "alt": "志賀町優良特産品_さざえ最中",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0974"
+    },
+    {
       "title": "無縁墓地近景1",
       "spot": "その他",
       "spotId": "other",
@@ -11395,6 +11544,49 @@
       "id": "P0947"
     },
     {
+      "title": "志賀町優良特産品_さくら貝",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "さくら貝",
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0956-thumb.jpg",
+      "large": "assets/img/lib/P0956-large.jpg",
+      "alt": "志賀町優良特産品_さくら貝",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0956"
+    },
+    {
+      "title": "志賀町優良特産品_スルメイカいしる干し",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0975-thumb.jpg",
+      "large": "assets/img/lib/P0975-large.jpg",
+      "alt": "志賀町優良特産品_スルメイカいしる干し",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0975"
+    },
+    {
       "title": "無縁墓地全景2",
       "spot": "その他",
       "spotId": "other",
@@ -11940,6 +12132,48 @@
       "id": "P0948"
     },
     {
+      "title": "志賀町優良特産品_こぼりのチーズまんじゅう",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0957-thumb.jpg",
+      "large": "assets/img/lib/P0957-large.jpg",
+      "alt": "志賀町優良特産品_こぼりのチーズまんじゅう",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0957"
+    },
+    {
+      "title": "志賀町優良特産品_加能ガニ",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0976-thumb.jpg",
+      "large": "assets/img/lib/P0976-large.jpg",
+      "alt": "志賀町優良特産品_加能ガニ",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0976"
+    },
+    {
       "title": "無縁墓地全景3",
       "spot": "その他",
       "spotId": "other",
@@ -12354,6 +12588,48 @@
       "id": "P0930"
     },
     {
+      "title": "志賀町優良特産品_ころダック",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0958-thumb.jpg",
+      "large": "assets/img/lib/P0958-large.jpg",
+      "alt": "志賀町優良特産品_ころダック",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0958"
+    },
+    {
+      "title": "志賀町優良特産品_活アワビ",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0977-thumb.jpg",
+      "large": "assets/img/lib/P0977-large.jpg",
+      "alt": "志賀町優良特産品_活アワビ",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0977"
+    },
+    {
       "title": "猿田彦神社",
       "spot": "その他",
       "spotId": "other",
@@ -12657,6 +12933,48 @@
       "id": "P0931"
     },
     {
+      "title": "志賀町優良特産品_ころちゃん",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0959-thumb.jpg",
+      "large": "assets/img/lib/P0959-large.jpg",
+      "alt": "志賀町優良特産品_ころちゃん",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0959"
+    },
+    {
+      "title": "志賀町優良特産品_活サザエ2",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0978-thumb.jpg",
+      "large": "assets/img/lib/P0978-large.jpg",
+      "alt": "志賀町優良特産品_活サザエ2",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0978"
+    },
+    {
       "title": "過去帳看板",
       "spot": "その他",
       "spotId": "other",
@@ -12912,24 +13230,47 @@
       "id": "P0911"
     },
     {
-      "title": "金刀比羅神社",
+      "title": "志賀町優良特産品_さくら貝円ストラップ",
       "spot": "その他",
       "spotId": "other",
       "area": "",
       "season": [],
       "tags": [
-        "神社",
-        "チラシ・ポスター向き"
+        "さくら貝",
+        "お土産",
+        "特産品",
+        "印刷物向き"
       ],
-      "thumb": "assets/img/lib/P0993-thumb.jpg",
-      "large": "assets/img/lib/P0993-large.jpg",
-      "alt": "金刀比羅神社",
+      "thumb": "assets/img/lib/P0960-thumb.jpg",
+      "large": "assets/img/lib/P0960-large.jpg",
+      "alt": "志賀町優良特産品_さくら貝円ストラップ",
       "credit": "© 志賀町",
       "photographer": "志賀町",
       "source": "その他",
       "restricted": false,
-      "genre": "自然風景",
-      "id": "P0993"
+      "genre": "特産品",
+      "id": "P0960"
+    },
+    {
+      "title": "志賀町優良特産品_志賀疾風太鼓",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "SNS向き"
+      ],
+      "thumb": "assets/img/lib/P0979-thumb.jpg",
+      "large": "assets/img/lib/P0979-large.jpg",
+      "alt": "志賀町優良特産品_志賀疾風太鼓",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "祭り",
+      "id": "P0979"
     },
     {
       "title": "高爪山_9",
@@ -13104,6 +13445,48 @@
       "id": "P0912"
     },
     {
+      "title": "志賀町優良特産品_てらおか風舎の能登牛物語",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0961-thumb.jpg",
+      "large": "assets/img/lib/P0961-large.jpg",
+      "alt": "志賀町優良特産品_てらおか風舎の能登牛物語",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0961"
+    },
+    {
+      "title": "志賀町優良特産品_能登牛すきやき肉",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0980-thumb.jpg",
+      "large": "assets/img/lib/P0980-large.jpg",
+      "alt": "志賀町優良特産品_能登牛すきやき肉",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0980"
+    },
+    {
       "title": "高爪山_10",
       "spot": "その他",
       "spotId": "other",
@@ -13255,6 +13638,48 @@
       "id": "P0913"
     },
     {
+      "title": "志賀町優良特産品_ますほ貝ネックレス",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0962-thumb.jpg",
+      "large": "assets/img/lib/P0962-large.jpg",
+      "alt": "志賀町優良特産品_ますほ貝ネックレス",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0962"
+    },
+    {
+      "title": "志賀町優良特産品_能登金時",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0981-thumb.jpg",
+      "large": "assets/img/lib/P0981-large.jpg",
+      "alt": "志賀町優良特産品_能登金時",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0981"
+    },
+    {
       "title": "高爪山 1",
       "spot": "その他",
       "spotId": "other",
@@ -13357,6 +13782,48 @@
       "restricted": false,
       "genre": "祭り",
       "id": "P0914"
+    },
+    {
+      "title": "志賀町優良特産品_嫁入り紅白幸せせんべい",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0963-thumb.jpg",
+      "large": "assets/img/lib/P0963-large.jpg",
+      "alt": "志賀町優良特産品_嫁入り紅白幸せせんべい",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0963"
+    },
+    {
+      "title": "志賀町優良特産品_能登汐風ごぼう",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0982-thumb.jpg",
+      "large": "assets/img/lib/P0982-large.jpg",
+      "alt": "志賀町優良特産品_能登汐風ごぼう",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0982"
     },
     {
       "title": "高爪山_11",
@@ -13464,6 +13931,48 @@
       "id": "P0915"
     },
     {
+      "title": "志賀町優良特産品_最勝幸露柿（スティック柿）",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0964-thumb.jpg",
+      "large": "assets/img/lib/P0964-large.jpg",
+      "alt": "志賀町優良特産品_最勝幸露柿（スティック柿）",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0964"
+    },
+    {
+      "title": "志賀町優良特産品_能登豚",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0983-thumb.jpg",
+      "large": "assets/img/lib/P0983-large.jpg",
+      "alt": "志賀町優良特産品_能登豚",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0983"
+    },
+    {
       "title": "福浦祭り_29",
       "spot": "その他",
       "spotId": "other",
@@ -13545,6 +14054,27 @@
       "restricted": false,
       "genre": "祭り",
       "id": "P0916"
+    },
+    {
+      "title": "志賀町優良特産品_最勝幸露柿（切りころ柿）",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0965-thumb.jpg",
+      "large": "assets/img/lib/P0965-large.jpg",
+      "alt": "志賀町優良特産品_最勝幸露柿（切りころ柿）",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0965"
     },
     {
       "title": "福浦祭り_30",
@@ -13630,6 +14160,27 @@
       "id": "P0917"
     },
     {
+      "title": "志賀町優良特産品_志賀あられ",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0966-thumb.jpg",
+      "large": "assets/img/lib/P0966-large.jpg",
+      "alt": "志賀町優良特産品_志賀あられ",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0966"
+    },
+    {
       "title": "福浦祭り_31",
       "spot": "その他",
       "spotId": "other",
@@ -13713,6 +14264,27 @@
       "id": "P0918"
     },
     {
+      "title": "志賀町優良特産品_志賀かきもち",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0967-thumb.jpg",
+      "large": "assets/img/lib/P0967-large.jpg",
+      "alt": "志賀町優良特産品_志賀かきもち",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0967"
+    },
+    {
       "title": "福浦祭り_47",
       "spot": "その他",
       "spotId": "other",
@@ -13775,6 +14347,27 @@
       "id": "P0919"
     },
     {
+      "title": "志賀町優良特産品_志賀米コシヒカリ",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0968-thumb.jpg",
+      "large": "assets/img/lib/P0968-large.jpg",
+      "alt": "志賀町優良特産品_志賀米コシヒカリ",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0968"
+    },
+    {
       "title": "福浦祭り_48",
       "spot": "その他",
       "spotId": "other",
@@ -13814,6 +14407,27 @@
       "restricted": false,
       "genre": "祭り",
       "id": "P0920"
+    },
+    {
+      "title": "志賀町優良特産品_能登かぼちゃ",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0969-thumb.jpg",
+      "large": "assets/img/lib/P0969-large.jpg",
+      "alt": "志賀町優良特産品_能登かぼちゃ",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0969"
     },
     {
       "title": "福浦祭り_49",
@@ -13857,6 +14471,27 @@
       "id": "P0921"
     },
     {
+      "title": "志賀町優良特産品_能登だいこん",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0970-thumb.jpg",
+      "large": "assets/img/lib/P0970-large.jpg",
+      "alt": "志賀町優良特産品_能登だいこん",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0970"
+    },
+    {
       "title": "福浦祭り_50",
       "spot": "その他",
       "spotId": "other",
@@ -13896,6 +14531,27 @@
       "restricted": false,
       "genre": "祭り",
       "id": "P0922"
+    },
+    {
+      "title": "志賀町優良特産品_能登長なす",
+      "spot": "その他",
+      "spotId": "other",
+      "area": "",
+      "season": [],
+      "tags": [
+        "お土産",
+        "特産品",
+        "印刷物向き"
+      ],
+      "thumb": "assets/img/lib/P0971-thumb.jpg",
+      "large": "assets/img/lib/P0971-large.jpg",
+      "alt": "志賀町優良特産品_能登長なす",
+      "credit": "© 志賀町",
+      "photographer": "志賀町",
+      "source": "その他",
+      "restricted": false,
+      "genre": "特産品",
+      "id": "P0971"
     },
     {
       "title": "福浦祭り_51",
