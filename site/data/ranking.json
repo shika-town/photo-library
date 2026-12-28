@@ -3,6 +3,20 @@
   "periodDays": 30,
   "photos": [
     {
+      "id": "P0008",
+      "downloads": 1,
+      "title": "上空から見た増穂浦海岸とベンチ",
+      "area": "富来エリア",
+      "thumb": "assets/img/lib/P0008-thumb.jpg",
+      "alt": "上空から見た増穂浦海岸とベンチ",
+      "tags": [
+        "海",
+        "空撮",
+        "ベンチ",
+        "チラシ・ポスター向き"
+      ]
+    },
+    {
       "id": "P0009",
       "downloads": 1,
       "title": "海沿いに続くベンチ",
@@ -30,12 +44,55 @@
       ]
     },
     {
+      "id": "P0020",
+      "downloads": 1,
+      "title": "海岸から望む巌門",
+      "area": "富来エリア",
+      "thumb": "assets/img/lib/P0020-thumb.jpg",
+      "alt": "海岸から望む巌門",
+      "tags": [
+        "海",
+        "岩",
+        "遊覧船",
+        "チラシ・ポスター向き"
+      ]
+    },
+    {
+      "id": "P0025",
+      "downloads": 1,
+      "title": "能登金剛遊覧船",
+      "area": "富来エリア",
+      "thumb": "assets/img/lib/P0025-thumb.jpg",
+      "alt": "能登金剛遊覧船",
+      "tags": [
+        "海",
+        "岩",
+        "遊覧船",
+        "チラシ・ポスター向き"
+      ]
+    },
+    {
       "id": "P0027",
       "downloads": 1,
       "title": "水面に映る薄暮の空",
       "area": "志賀エリア",
       "thumb": "assets/img/lib/P0027-thumb.jpg",
       "alt": "水面に映る薄暮の空",
+      "tags": [
+        "夕陽",
+        "海",
+        "島",
+        "神社",
+        "チラシ・ポスター向き"
+      ]
+    },
+    {
+      "id": "P0028",
+      "downloads": 1,
+      "title": "黄金色に染まる海岸",
+      "area": "志賀エリア",
+      "thumb": "assets/img/lib/P0028-thumb.jpg",
+      "alt": "黄金色に染まる海岸",
       "tags": [
         "夕陽",
         "海",
@@ -86,61 +143,6 @@
       "tags": [
         "海",
         "岩",
-        "チラシ・ポスター向き"
-      ]
-    },
-    {
-      "id": "P0567",
-      "downloads": 1,
-      "title": "大笹波水田_3",
-      "area": "",
-      "thumb": "assets/img/lib/P0567-thumb.jpg",
-      "alt": "大笹波水田_3",
-      "tags": [
-        "棚田",
-        "水田",
-        "大笹波",
-        "チラシ・ポスター向き"
-      ]
-    },
-    {
-      "id": "P0763",
-      "downloads": 1,
-      "title": "太鼓_1",
-      "area": "",
-      "thumb": "assets/img/lib/P0763-thumb.jpg",
-      "alt": "太鼓_1",
-      "tags": [
-        "太鼓",
-        "音楽",
-        "SNS向き"
-      ]
-    },
-    {
-      "id": "P0805",
-      "downloads": 1,
-      "title": "さくら貝_9",
-      "area": "富来エリア",
-      "thumb": "assets/img/lib/P0805-thumb.jpg",
-      "alt": "さくら貝_9",
-      "tags": [
-        "海",
-        "砂浜",
-        "さくら貝",
-        "チラシ・ポスター向き"
-      ]
-    },
-    {
-      "id": "P0855",
-      "downloads": 1,
-      "title": "旧福浦灯台_23",
-      "area": "富来エリア",
-      "thumb": "assets/img/lib/P0855-thumb.jpg",
-      "alt": "旧福浦灯台_23",
-      "tags": [
-        "名所旧跡",
-        "建築",
-        "灯台",
         "チラシ・ポスター向き"
       ]
     }
