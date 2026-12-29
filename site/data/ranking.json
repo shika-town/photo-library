@@ -4,7 +4,7 @@
   "photos": [
     {
       "id": "P0949",
-      "downloads": 6,
+      "downloads": 8,
       "title": "商工祭2026_6",
       "area": "",
       "thumb": "assets/img/lib/P0949-thumb.jpg",
@@ -19,7 +19,7 @@
     },
     {
       "id": "P0008",
-      "downloads": 1,
+      "downloads": 2,
       "title": "上空から見た増穂浦海岸とベンチ",
       "area": "富来エリア",
       "thumb": "assets/img/lib/P0008-thumb.jpg",
@@ -87,6 +87,21 @@
       ]
     },
     {
+      "id": "P0026",
+      "downloads": 1,
+      "title": "島の向こうに沈む夕陽",
+      "area": "志賀エリア",
+      "thumb": "assets/img/lib/P0026-thumb.jpg",
+      "alt": "島の向こうに沈む夕陽",
+      "tags": [
+        "夕陽",
+        "海",
+        "島",
+        "神社",
+        "チラシ・ポスター向き"
+      ]
+    },
+    {
       "id": "P0027",
       "downloads": 1,
       "title": "水面に映る薄暮の空",
@@ -131,21 +146,6 @@
         "灯台",
         "日本最古",
         "SNS向き"
-      ]
-    },
-    {
-      "id": "P0048",
-      "downloads": 1,
-      "title": "遠浅の大島海水浴場",
-      "area": "志賀エリア",
-      "thumb": "assets/img/lib/P0048-thumb.jpg",
-      "alt": "遠浅の大島海水浴場",
-      "tags": [
-        "海",
-        "名所旧跡",
-        "キャンプ",
-        "青空",
-        "チラシ・ポスター向き"
       ]
     }
   ]
